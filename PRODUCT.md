@@ -6,11 +6,11 @@ brand
 
 ## Users
 
-CoCo Project serves structural biology laboratories, especially cryo-EM researchers, graduate students, PIs, and scientific software users who need a clear, approachable entry point for related cryo-EM analysis tools.
+CoCo Project serves structural biology laboratories, especially cryo-EM researchers, graduate students, PIs, and scientific software users who want a clear, calm cryo-EM copilot that takes cryo-EM movies to atomic models in one browser workspace.
 
 ## Product Purpose
 
-The homepage should help visitors understand CoCo as a shared graphical workspace for cryo-EM data preparation, reconstruction, and analysis. CryoSieve, CryoPROS, EModelG, CoCoFold & CoCoFlex, and Structure Validation are featured modules within a broader set of connected jobs. The primary conversion goal is downloading CoCo; the secondary goal is understanding how its workflow tools fit together.
+The homepage should present CoCo as a standalone cryo-EM copilot—taking cryo-EM movies to atomic models in one browser workspace, from workstation to cluster ("You make the scientific decisions. CoCo handles the rest."). CoCoFold & CoCoFlex, CryoSieve, CryoPROS, EModelG, and Structure Validation are featured built-in methods in the same job graph alongside preprocessing, 2D classification, and reconstruction—not separate external tools bundled into an integration shell. CryoSPARC is optional and only needed for CryoSPARC-backed steps. The primary conversion goal is downloading CoCo; the secondary goal is understanding the workspace and its built-in methods.
 
 ## Brand Personality
 
@@ -22,11 +22,11 @@ Avoid generic research-project template pages, exaggerated SaaS landing-page sty
 
 ## Design Principles
 
-1. Explain the system relationship first: CoCo is the GUI hub for connected processing jobs; CryoSieve, CryoPROS, EModelG, CoCoFold & CoCoFlex, and Structure Validation are featured analysis modules, not the full job catalog.
+1. Lead with CoCo as the cryo-EM copilot: CoCo takes cryo-EM movies to atomic models in one browser workspace (workstation to cluster); CoCoFold & CoCoFlex, CryoSieve, CryoPROS, EModelG, and Structure Validation are featured methods built into the same job graph, not the full job catalog or external wrapped programs.
 2. Make download confidence high: the primary action should be easy to find, visually calm, and supported by enough context to feel trustworthy.
 3. Prefer academic clarity over sales language: use precise, readable copy that respects scientific users.
 4. Keep the experience gentle and composed: visual polish should support comprehension, not compete with the content.
-5. Show modular capability without fragmentation: the homepage should make the supported workflow tools feel like one coherent project.
+5. Present one coherent software system: every featured method is part of CoCo, sharing the same job graph, managed runtime, and viewers.
 
 ## Accessibility & Inclusion
 

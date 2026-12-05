@@ -1,6 +1,6 @@
 ---
 name: CoCo Project
-description: Calm academic brand system for the CoCo cryo-EM module hub.
+description: Calm academic brand system for CoCo, your cryo-EM copilot from cryo-EM movies to atomic models.
 colors:
   paper: "oklch(97.5% 0.008 99)"
   paper-soft: "oklch(96% 0.01 101)"
@@ -118,7 +118,7 @@ This system rejects generic research-project template pages, exaggerated SaaS la
 - Regular-weight serif headings for academic calm, Nunito Sans for readable instructions.
 - Diagrammatic structure over card-grid repetition.
 - Ambient tactile depth, never glassy or glossy.
-- CoCo is always the hub; module pages extend the system without competing with it.
+- CoCo is always the primary software and browser workspace; featured method pages extend the system without competing with it.
 
 ## 2. Colors
 
@@ -222,8 +222,8 @@ Elevation is ambient tactile. Surfaces feel touchable because they cast soft, br
 
 ### First Screen
 
-- **Structure:** Eyebrow, three-line display title, two-line lede, the Download CoCo pill with its Linux mark and version note, then an Explore modules text link. A decorative density-map gallery (`aria-hidden`, WebP at 1x and 2x) sits beside the copy.
-- **Icons:** The Download CoCo pill carries only the Linux mark before its label; it has no trailing arrow. Explore modules ends with one right arrow: a 45° line arrow whose stroke matches the text weight, 0.9em wide and 0.45em from the label. On hover it moves 3px right, and it stays still on touch devices and under reduced motion.
+- **Structure:** Eyebrow, three-line display title, two-line lede, the Download CoCo pill with its Linux mark and version note, then an Explore featured methods text link. A decorative density-map gallery (`aria-hidden`, WebP at 1x and 2x) sits beside the copy.
+- **Icons:** The Download CoCo pill carries only the Linux mark before its label; it has no trailing arrow. Explore featured methods ends with one right arrow: a 45° line arrow whose stroke matches the text weight, 0.9em wide and 0.45em from the label. On hover it moves 3px right, and it stays still on touch devices and under reduced motion.
 - **Layout:** The first screen shares the page container, so its left edge matches the header and every section. From 58rem it is two columns (copy 0.9fr, gallery 1.1fr); below that the gallery follows the copy at no more than 34rem wide.
 - **Scale:** Sizes grow with the viewport and stop at their 1440px values, because the container stops growing there. Use `clamp()` and rem, never artboard units or absolute positioning.
 
@@ -250,12 +250,12 @@ Elevation is ambient tactile. Surfaces feel touchable because they cast soft, br
 
 ### Module Pages
 
-- **Structure:** Every module page follows the same order: a Back to modules bar (with an optional GitHub or setup-guide link on the right), a hero with the "CoCo analysis module" kicker, title, lede, and figure, an at-a-glance fact list, module content, a "Use … in CoCo" step panel, publications, and a closing panel. Content forms may differ by module; the order and navigation do not.
-- **No versions:** Module pages carry no version information: no module versions, CoCo release labels, or preview status.
+- **Structure:** Every method page follows the same order: a Back to methods bar (with an optional GitHub or setup-guide link on the right), a hero with the "CoCo method" kicker, title, lede, and figure, an at-a-glance fact list, method content, a "Use … in CoCo" step panel, publications, and a closing panel ("… is part of CoCo."). Content forms may differ by method; the order and navigation do not.
+- **No versions:** Method pages carry no version information: no method versions, CoCo release labels, or preview status.
 - **At a glance:** A ruled `dl` of two to four short facts (inputs, outputs, compute, jobs). Use only facts the page already supports, and omit unknown fields. Four columns from 58rem, two below, one below 36rem.
 - **Steps:** Numbered ruled columns describe algorithms; the same steps inside a paper-tinted panel describe what the user does in CoCo. Below 36rem steps become compact rows with the number beside the title.
 - **Research results:** Each case has an `h3`, its figure, and only result metrics as large numbers. Input conditions such as map resolution belong in the figure caption.
-- **Closing panel:** One Download CoCo primary button, a secondary installation or setup guide link, and quiet previous/next module links in homepage order.
+- **Closing panel:** One Download CoCo primary button, a secondary installation or setup guide link, and quiet previous/next method links in homepage order.
 - **Media:** Hero images use a quiet border, soft shadow, and no rotation. Silent movies show a visible title and one-sentence description, with play, position, elapsed / total time, speed, and full-screen controls.
 
 ### Figures and Tables
@@ -267,7 +267,7 @@ Elevation is ambient tactile. Surfaces feel touchable because they cast soft, br
 
 ### Do:
 
-- **Do** keep CoCo as the central GUI hub in both copy and layout.
+- **Do** keep CoCo as the primary cryo-EM copilot and browser workspace in both copy and layout.
 - **Do** use OKLCH tokens from the frontmatter for all new colors.
 - **Do** keep the primary CTA singular: Download CoCo should remain the only primary action.
 - **Do** use tinted paper neutrals for large surfaces and full Sage Ink for headings.

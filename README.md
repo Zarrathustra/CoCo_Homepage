@@ -1,6 +1,6 @@
 # CoCo Project Homepage
 
-CoCo Project Homepage 是 CoCo 项目的官方网站首页，用于介绍 CoCo 作为 cryo-EM 数据准备、重构与分析的统一工作区，并说明五个重点模块在工作流中的作用。
+CoCo Project Homepage 是 CoCo 项目的官方网站首页，用于介绍 CoCo 作为冷冻电镜数据处理副驾驶（Cryo-EM Copilot），在一个浏览器工作空间中完成从原始 cryo-EM movies 到原子模型的全流程处理，并展示内置在同一任务图中的五个重点方法。
 
 页面前端没有 npm、框架或构建流程；生产环境由 Spring Boot 提供静态页面、外部发布包和长期统计服务。纯静态服务器仍可用于布局预览，但不会记录访问或下载统计。
 
@@ -8,9 +8,9 @@ CoCo Project Homepage 是 CoCo 项目的官方网站首页，用于介绍 CoCo �
 
 CoCo 面向结构生物学实验室、cryo-EM 研究者、研究生、PI 和科学软件用户。首页重点传达三点：
 
-- CoCo 是统一 GUI 入口。
-- CryoSieve、CryoPROS、EModelG、CoCoFold & CoCoFlex 和 Structure Validation 是重点介绍的分析模块；CoCo 还包含数据导入、粒子挑选与提取、分类、重构和 CryoSPARC 导出等任务。
-- 页面主要转化目标是 `Download CoCo v0.3.10`，而不是分别下载各模块。
+- CoCo 是端到端的 Cryo-EM Copilot（`CoCo takes cryo-EM movies to atomic models.` / `You make the scientific decisions. CoCo handles the rest.`），不再定位为第三方软件集成平台。
+- CoCoFold & CoCoFlex、CryoSieve、CryoPROS、EModelG 和 Structure Validation 是直接内置在同一任务图里的重点方法（Featured methods）；CoCo 同时覆盖从原始电影导入、运动校正、CTFA、挑选提取到二维分类与重构的完整链路，CryoSPARC 仅为可选协作环节。
+- 页面主要转化目标是 `Download CoCo v0.3.10`（一套安装覆盖工作站与集群）。
 
 当前发布版本为 `v0.3.10`，首页主按钮通过 `/downloads/coco-0.3.10.tar.gz` 下载外部发布包。`#install-v0-3-10` 展示该版完整安装指南；`#changelog` 展示依据源码编写的 v0.3.10 更新日志。`#install` 保留为最新指南兼容入口，`#changelogs` 列出所有日志；v0.3.5、v0.3.2、v0.2.0 的完整日志分别保留在 `#changelog-v0-3-5`、`#changelog-v0-3-2`、`#changelog-v0-2-0`。历史安装指南保留 v0.3.5、v0.3.2、v0.2.0、v0.1.0，每个指南顶部均可切换版本。
 
@@ -432,8 +432,8 @@ v0.3.2、v0.2.0 历史指南分别依据 CoCo 对应 release tag 的 `INSTALL.md
 
 - 温和、专业、偏学术的页面语气。
 - Warm paper / research atlas 视觉风格。
-- CoCo 作为中心 GUI hub。
-- CryoSieve、CryoPROS、EModelG、CoCoFold & CoCoFlex 和 Structure Validation 围绕 CoCo 作为模块能力展示。
+- CoCo 作为独立的冷冻电镜数据处理副驾驶与浏览器工作空间，而非外挂集成壳。
+- CoCoFold & CoCoFlex、CryoSieve、CryoPROS、EModelG 和 Structure Validation 作为内置在同一任务图中的重点方法展示。
 - 使用柔和的 coconut、leaf、slate 与 warm ink 色彩体系；首页五个模块使用相同的中性配色，EModelG 详情页沿用 CryoPROS 的绿色，不使用独立紫色。
 - 保持 `Download CoCo v0.3.10` 作为唯一主行动，不让模块链接、GitHub 或论文引用与它竞争。
 
